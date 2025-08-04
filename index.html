@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Purple Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Home Screen overlay -->
+     <div id="homeScreen">
+        <h1>Welcome to the game!</h1>
+        <button id="playBtn">Play</button>
+     </div>
+    <canvas id="starCanvas"></canvas>
+    <canvas id="gameCanvas"></canvas>
+    <div id="score">Distance: 0</div>
+
+    <!-- Background music -->
+    <audio id="bgMusic" loop>
+        <source src="baackground.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- Game over sound -->
+     <audio id="gameOverSound">
+        <source src="gameOver.mp3" type="audio/mp3">
+     </audio>
+
+   <script src="script.js"></script>
+  </body>
+</html>
