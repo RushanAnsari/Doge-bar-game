@@ -1,82 +1,103 @@
-body {
+html, body {
   margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background: #e3f0fa; /* Light blue */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   overflow: hidden;
-  background: #0a0017;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: #cdb4db;
-  user-select: none;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
 }
 
-#starCanvas {
-  position: fixed;
-  top: 0;
-  left: 0;
+body {
+  min-height: 100vh;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#gameContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100vw;
   height: 100vh;
-  z-index: 0;
-  background: #0a0017;
 }
 
 #gameCanvas {
-  position: relative;
-  width: 400px;
-  height: 600px;
-  border-radius: 12px;
-  box-shadow: 0 0 20px #7f00ffaa;
-  background: transparent;
-  z-index: 1;
-  flex-shrink: 0;
-}
-#score {
-  position: fixed;
-  top: 20px;
-  right: 20px;
-  font-size: 24px;
-  font-weight: 600;
-  z-index: 2;
-  pointer-events: none;
-  text-shadow: 0 0 8px #a88fc1;
+  background: #fafdff;
+  border-radius: 16px;
+  box-shadow: 0 0 24px #6ec1e4;
+  display: block;
 }
 
+/* Score top-right */
+#score {
+  position: fixed;
+  top: 18px;
+  right: 36px;
+  color: #379bb3;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 0 0 6px #b9e5fc;
+  user-select: none;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Homescreen overlay */
 #homeScreen {
-    position: fixed;
-    width: 100%;
-    height: 100%;
-    background: #1a0b3d;
-    color: #cdb4db;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    top: 0;
-    left: 0;
-    z-index: 10;
-    text-align: center;
-    user-select: none;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: #d8ebf8;
+  color: #379bb3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  text-align: center;
+  user-select: none;
 }
 
 #homeScreen h1 {
-    font-size: 48px;
-    margin-bottom: 30px;
-    text-shadow: 2px 2px 8px #6a0dad;
+  font-size: 7vw;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 8px #8ed6fb;
 }
 
 #playBtn {
-    padding: 15px 40px;
-    font-size: 22px;
-    background: #6a0dad;
-    border: none;
-    border-radius: 10px;
-    color: #fff;
-    cursor: pointer;
-    box-shadow: 0 0 15px #7f00ff;
-    transition: background-color 0.3s ease;
+  padding: 14px 38px;
+  font-size: 3vw;
+  background: #41b4e6;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 14px #8ed6fb;
+  transition: background 0.2s;
 }
 
-#playBtn:hover{
-    background-color: #7f00ff;
+#playBtn:hover {
+  background: #84d0f7;
+  color: #116988;
+}
+
+/* --- Media Queries for Mobile adjustments --- */
+@media (max-width: 650px) {
+  #score {
+    font-size: 18px;
+    right: 10px;
+    top: 5px;
+  }
+  #homeScreen h1 {
+    font-size: 30px;
+  }
+  #playBtn {
+    font-size: 16px;
+    padding: 10px 22px;
+  }
 }
